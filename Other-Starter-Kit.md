@@ -1,6 +1,6 @@
-I provide a lot of project templates based on same requirements and patterns. Please visit these repositories too if you are interested. Any contributions, improvements and ideas will be welcomed and appreciated. 
+I provide a lot of other starter kits. Please visit these repositories too if you are interested. Any contributions, improvements and ideas will be welcomed and appreciated. 
 
-Keep in mind that the purpose of these repositories is to make engineers feel easy when starting new project. Because they don't need to do any other setup for their repository to work and run, like Unit Test, Code Coverage, Static Analysis, CI/CD, Authentication Logic etc. In short, they can just focus to the application they want to build.
+Keep in mind that the purpose of these starter kits is to make engineers feel easy when starting new project. Because they don't need to do any other setup for their project to work and run, like Unit Test, Code Coverage, Static Analysis, CI/CD, Authentication Logic etc. In short, they can just focus to the business logic of application they want to build, without worrying about a lot of setup.
 
 __Python__:
 

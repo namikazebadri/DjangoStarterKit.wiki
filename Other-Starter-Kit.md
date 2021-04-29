@@ -65,7 +65,7 @@ __Serverless Project__:
 - [Golang Serverless Starter Kit](https://github.com/namikazebadri/GolangServerlessStarterKit)
 - [Java Serverless Starter Kit](https://github.com/namikazebadri/JavaServerlessStarterKit)
 - [Ruby Serverless Starter Kit](https://github.com/namikazebadri/RubyServerlessStarterKit)
-- [.NETCore Serverless Starter Kit](https://github.com/namikazebadri/DotNETCoreServerlessStarterKit)
+- [DotNET Core Serverless Starter Kit](https://github.com/namikazebadri/DotNETCoreServerlessStarterKit)
 - [NodeJS Serverless Starter Kit](https://github.com/namikazebadri/NodeJSServerlessStarterKit)
 
 __Library Project__:
@@ -78,4 +78,4 @@ __Library Project__:
 - [PHP Library](https://github.com/namikazebadri/PHPLibrary)
 - [Rust Library](https://github.com/namikazebadri/RustLibrary)
 - [Elixir Library](https://github.com/namikazebadri/ElixirLibrary)
-- [.NET Library](https://github.com/namikazebadri/DotNetLibrary)
+- [DotNET Library](https://github.com/namikazebadri/DotNetLibrary)

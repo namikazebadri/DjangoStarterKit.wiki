@@ -1,7 +1,7 @@
 - [Home]()
 - [Requirements]()
 - [Installation]()
-- Usage
+- [Usage]()
   - [Development]()
   - [Continues Integration]()
   - [Continues Deployment]()

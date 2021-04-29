@@ -51,3 +51,18 @@ __Frontend__:
 - [ReactJS Starter Kit](https://github.com/namikazebadri/ReactJSStarterKit)
 - [Vue Starter Kit](https://github.com/namikazebadri/VueStarterKit)
 - [Angular Starter Kit](https://github.com/namikazebadri/AngularStarterKit)
+
+Aside from frameworks starter kit, i have also created starter kit for serverless project and library project for various programming language, you can check it here:
+
+__Serverless Project__:
+
+- [Python Serverless Starter Kit](https://github.com/namikazebadri/PythonServerlessStarterKit)
+- [Python DjangoORM Serverless Starter Kit](https://github.com/namikazebadri/PythonDjangoORMServerlessStarterKit)
+- [Golang Serverless Starter Kit](https://github.com/namikazebadri/GolangServerlessStarterKit)
+- [Java Serverless Starter Kit](https://github.com/namikazebadri/JavaServerlessStarterKit)
+- [Ruby Serverless Starter Kit](https://github.com/namikazebadri/RubyServerlessStarterKit)
+- [.NETCore Serverless Starter Kit](https://github.com/namikazebadri/DotNETCoreServerlessStarterKit)
+- [NodeJS Serverless Starter Kit](https://github.com/namikazebadri/NodeJSServerlessStarterKit)
+
+__Library Project__:
+

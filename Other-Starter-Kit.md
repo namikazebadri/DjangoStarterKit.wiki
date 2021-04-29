@@ -52,7 +52,7 @@ __Frontend__:
 - [Vue Starter Kit](https://github.com/namikazebadri/VueStarterKit)
 - [Angular Starter Kit](https://github.com/namikazebadri/AngularStarterKit)
 
----
+## Other Kind of Starter Kit
 
 Aside from frameworks starter kit, i have also created starter kit for serverless project and library project for various programming language, you can check it here:
 

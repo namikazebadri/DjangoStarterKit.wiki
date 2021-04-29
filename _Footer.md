@@ -1,1 +1,1 @@
-Crafted and maintained by [Unis Badri](https://www.unisbadri.com)
+Crafted and maintained by [Unis Badri](https://www.unisbadri.com).

@@ -52,6 +52,8 @@ __Frontend__:
 - [Vue Starter Kit](https://github.com/namikazebadri/VueStarterKit)
 - [Angular Starter Kit](https://github.com/namikazebadri/AngularStarterKit)
 
+All starter kit built upon same patterns and same principles to maintain consistency on project structure and flow.
+
 ## Other Kind of Starter Kit
 
 Aside from frameworks starter kit, i have also created starter kit for serverless project and library project for various programming language, you can check it here:

@@ -56,7 +56,7 @@ All starter kit built upon same patterns and same principles to maintain consist
 
 ## Other Kind of Starter Kit
 
-Aside from frameworks starter kit, i have also created starter kit for serverless project and library project for various programming language, you can check it here:
+Aside from frameworks starter kit, i have also created starter kit for serverless project and library project for various programming languages, you can check it here:
 
 __Serverless Project__:
 

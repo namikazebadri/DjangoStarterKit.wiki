@@ -4,50 +4,50 @@ Keep in mind that the purpose of these repositories is to make engineers feel ea
 
 __Python__:
 
-- [Django Project Template](https://github.com/namikazebadri/DjangoProjectTemplate)
-- [Flask Project Template](https://github.com/namikazebadri/FlaskProjectTemplate)
+- [Django Starter Kit](https://github.com/namikazebadri/DjangoStarterKit)
+- [Flask Starter Kit](https://github.com/namikazebadri/FlaskStarterKit)
 
 __Java__:
 
-- [SpringBoot Project Template](https://github.com/namikazebadri/SpringBootProjectTemplate)
-- [PlayFramework Project Template](https://github.com/namikazebadri/PlayFrameworkProjectTemplate)
-- [Vaadin Project Template](https://github.com/namikazebadri/VaadinProjectTemplate)
-- [Grails Project Template](https://github.com/namikazebadri/GrailsProjectTemplate)
+- [SpringBoot Starter Kit](https://github.com/namikazebadri/SpringBootStarterKit)
+- [PlayFramework Starter Kit](https://github.com/namikazebadri/PlayFrameworkStarterKit)
+- [Vaadin Starter Kit](https://github.com/namikazebadri/VaadinStarterKit)
+- [Grails Starter Kit](https://github.com/namikazebadri/GrailsStarterKit)
 
 __Ruby__:
 
-- [Rails Project Template](https://github.com/namikazebadri/RailsProjectTemplate)
-- [Sinatra Project Template](https://github.com/namikazebadri/SinatraProjectTemplate)
+- [Rails Starter Kit](https://github.com/namikazebadri/RailsStarterKit)
+- [Sinatra Starter Kit](https://github.com/namikazebadri/SinatraStarterKit)
 
 __Golang__:
 
-- [Gin Project Template](https://github.com/namikazebadri/GinProjectTemplate)
-- [BeeGo Project Template](https://github.com/namikazebadri/BeeGoProjectTemplate)
+- [Gin Starter Kit](https://github.com/namikazebadri/GinStarterKit)
+- [BeeGo Starter Kit](https://github.com/namikazebadri/BeeGoStarterKit)
 
 __Rust__:
 
-- [ActixWeb Project Template](https://github.com/namikazebadri/ActixWebProjectTemplate)
+- [ActixWeb Starter Kit](https://github.com/namikazebadri/ActixWebStarterKit)
 
 __NodeJS__:
 
-- [SailsJS Project Template](https://github.com/namikazebadri/SailsProjectTemplate)
-- [ExpressJS Project Template](https://github.com/namikazebadri/ExpressJsProjectTemplate)
-- [AdonisJS Project Template](https://github.com/namikazebadri/AdonisProjectTemplate)
+- [SailsJS Starter Kit](https://github.com/namikazebadri/SailsStarterKit)
+- [ExpressJS Starter Kit](https://github.com/namikazebadri/ExpressJsStarterKit)
+- [AdonisJS Starter Kit](https://github.com/namikazebadri/AdonisStarterKit)
 
-- [MeteorJS Project Template](https://github.com/namikazebadri/MeteorJsProjectTemplate)
-- [NextJS Project Template](https://github.com/namikazebadri/NextJsProjectTemplate)
-- [NuxtJS Project Template](https://github.com/namikazebadri/NuxtJsProjectTemplate)
+- [MeteorJS Starter Kit](https://github.com/namikazebadri/MeteorJsStarterKit)
+- [NextJS Starter Kit](https://github.com/namikazebadri/NextJsStarterKit)
+- [NuxtJS Starter Kit](https://github.com/namikazebadri/NuxtJsStarterKit)
 
 __PHP__:
 
-- [Laravel Project Template](https://github.com/namikazebadri/LaravelProjectTemplate)
-- [CodeIgniter Project Template](https://github.com/namikazebadri/CodeIgniterProjectTemplate)
-- [Symfony Project Template](https://github.com/namikazebadri/SymfonyProjectTemplate)
-- [Phalcon Project Template](https://github.com/namikazebadri/PhalconProjectTemplate)
-- [Yii Project Template](https://github.com/namikazebadri/YiiProjectTemplate)
+- [Laravel Starter Kit](https://github.com/namikazebadri/LaravelStarterKit)
+- [CodeIgniter Starter Kit](https://github.com/namikazebadri/CodeIgniterStarterKit)
+- [Symfony Starter Kit](https://github.com/namikazebadri/SymfonyStarterKit)
+- [Phalcon Starter Kit](https://github.com/namikazebadri/PhalconStarterKit)
+- [Yii Starter Kit](https://github.com/namikazebadri/YiiStarterKit)
 
 __Frontend__:
 
-- [ReactJS Project Template](https://github.com/namikazebadri/ReactJSProjectTemplate)
-- [Vue Project Template](https://github.com/namikazebadri/VueProjectTemplate)
-- [Angular Project Template](https://github.com/namikazebadri/AngularProjectTemplate)
+- [ReactJS Starter Kit](https://github.com/namikazebadri/ReactJSStarterKit)
+- [Vue Starter Kit](https://github.com/namikazebadri/VueStarterKit)
+- [Angular Starter Kit](https://github.com/namikazebadri/AngularStarterKit)

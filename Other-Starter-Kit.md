@@ -66,3 +66,12 @@ __Serverless Project__:
 
 __Library Project__:
 
+- [Python Library](https://github.com/namikazebadri/PythonLibrary)
+- [Java Library](https://github.com/namikazebadri/JavaLibrary)
+- [Ruby Library](https://github.com/namikazebadri/RubyLibrary)
+- [Node Library](https://github.com/namikazebadri/NodeLibrary)
+- [Golang Library](https://github.com/namikazebadri/GolangLibrary)
+- [PHP Library](https://github.com/namikazebadri/PHPLibrary)
+- [Rust Library](https://github.com/namikazebadri/RustLibrary)
+- [Elixir Library](https://github.com/namikazebadri/ElixirLibrary)
+- [.NET Library](https://github.com/namikazebadri/DotNetLibrary)

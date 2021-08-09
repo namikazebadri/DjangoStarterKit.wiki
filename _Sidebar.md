@@ -17,6 +17,7 @@
   - [Cache Connection](Cache-Connection)
   - [REST API Development](REST-API-Development)
   - [GraphQL API Development](GraphQL-API-Development)
+  - [Web Development](Web-Development)
 - [Supported CI/CD Tools](Supported-CI-CD-Tools)
   - [Github Actions](Github-Actions)
   - [Google CloudBuild](Google-CloudBuild)

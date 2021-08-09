@@ -9,6 +9,7 @@
     - [GCR](GCR)
     - [ECR](ECR)
     - [DockerHub](DockerHub)
+    - [ACR](ACR)
     - [Container Based Deployment to VM](Container-Based-Deployment-to-VM)
   - [Database Connection](Database-Connection)
   - [Database Migration](Database-Migration)

@@ -22,6 +22,8 @@
 - [Supported CI/CD Tools](Supported-CI-CD-Tools)
   - [Github Actions](Github-Actions)
   - [Google CloudBuild](Google-CloudBuild)
+  - [Gitlab CI/CD](Gitlab-CI-CD)
+  - [Circle CI](Circle-CI)
 - [Used Libraries](Used-Libraries)
 - [Other Starter Kit](Other-Starter-Kit)
 - [Contributions](Contributions)

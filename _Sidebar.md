@@ -30,5 +30,5 @@
   - [Circle CI (Coming Soon)](Circle-CI)
   - [Travis CI (Coming Soon)](Travis-CI)
 - [Used Libraries](Used-Libraries)
-- [Other Starter Kit](Other-Starter-Kit)
+- [Other Starter Kit](Other-Starter-Kits)
 - [Contributions](Contributions)

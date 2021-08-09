@@ -1,1 +1,1 @@
-Any suggestions can be sent to my email at [unis.badri@elementcreativestudio.com](mailto:unis.badri@elementcreativestudio.com) or [uzumaki.unis@gmail.com](mailto:uzumaki.unis@gmail.com).
+Any suggestions can be sent to my email at [me@unisbadri.com](mailto:unis.badri@elementcreativestudio.com).

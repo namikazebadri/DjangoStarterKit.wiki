@@ -1,6 +1,7 @@
 - [Home](./)
 - [Requirements](Requirements)
 - [Installation](Installation)
+- [Environment Variables](Environment-Variables)
 - [Usage](Usage)
   - [Local Development](Local-Development)
   - [CI/CD](CI/CD)

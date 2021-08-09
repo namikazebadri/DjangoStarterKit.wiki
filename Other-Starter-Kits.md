@@ -1,6 +1,6 @@
 I provide a lot of other starter kits. Please visit these repositories too if you are interested. Any contributions, improvements and ideas will be welcomed and appreciated. 
 
-Keep in mind that the purpose of these starter kits is to make engineers feel easy when starting a new project, because they don't need to do any other setups except for __Environment Variables__ used in their project to make it work and run from local stage, to development stage, to staging stage and to production stage. Things like Unit Test, Code Coverage, Static Analysis and CI/CD are covered by these starter kits too. In short, Engineers can just focus on the business logic of the application they want to build, without worrying about a lot of setups needed to starting up new repository.
+Keep in mind that the purpose of these starter kits is to make engineers feel easy when starting a new project, because they don't need to do any other setups except for __Environment Variables__ used in their project to make it work and run from local stage, to development stage, to staging stage and to production stage. Things like Unit Test, Code Coverage, Static Analysis and CI/CD are covered by these starter kits too. In short, Engineers can just focus on the business logic of the application they want to build, without worrying about a lot of setups needed to starting up new project repository.
 
 __Python__:
 

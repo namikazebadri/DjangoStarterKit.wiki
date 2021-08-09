@@ -53,9 +53,9 @@ __Frontend__:
 
 All starter kits are built upon same pattern and same principles to maintain consistency on project structures and flows across frameworks.
 
-## Other Kind of Starter Kit
+## Other Kind of Starter Kits
 
-Aside from framework starter kits, i have also created starter kit for serverless project and library project for various programming languages, you can check it here:
+Aside from framework starter kits, i have also created starter kits for serverless project and library project for various programming languages, you can check them here:
 
 __Serverless Project__:
 
